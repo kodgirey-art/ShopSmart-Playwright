@@ -3,7 +3,7 @@ import {LoginPage} from '../pages/loginpage';
 import {InventoryPage} from '../pages/inventorypage';
 import { CartPage } from '../pages/cartpage';
 import users from '../test-data/users.json';
-import {BACKPACK , BACKLIGHT} from '../utiles/helper';
+import {BACKPACK , BACKLIGHT} from '../utils/helper';
 
 // before each test : site open and login
 test.beforeEach(async ({ page }) => {
