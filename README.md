@@ -7,7 +7,7 @@ ShopSmart-Playwright is a web application automation testing project developed u
 The project focuses on automating important software testing scenarios, including UI testing and API testing.
 
 - **UI Testing:** SauceDemo application
-- **API Testing:** Fake Store API
+- **API Testing:** DummyJSON API
 - **Automation Framework:** Playwright
 - **Programming Language:** TypeScript
 
@@ -32,7 +32,7 @@ This project demonstrates practical knowledge of automation testing, test case d
 - Visual Studio Code
 - Git and GitHub
 - SauceDemo
-- Fake Store API
+- DummyJSON API
 
 ## Project Structure
 
